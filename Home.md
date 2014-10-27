@@ -1,6 +1,6 @@
 Welcome to the BinaryLand wiki!
 
-Create a new project
+**Create a new project**
 
 $ cd cocos2d-x
 $ ./setup.py
