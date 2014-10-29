@@ -6,3 +6,7 @@ Welcome to the BinaryLand wiki!
 * $ ./setup.py
 * $ source ~/.bash_profile # may be ~/.bash_login or ~/.profile, depends on your environemnt
 * $ cocos new MyGame -p com.MyCompany.MyGame -l cpp -d ~/MyCompany
+
+**Android building**
+
+* cocos run -s /Volumes/PART2/MyGames/BinaryLand -p android
