@@ -9,6 +9,6 @@ Welcome to the BinaryLand wiki!
 
 **Android building**
 
-* cocos run -s /Volumes/PART2/MyGames/BinaryLand -p android
+* cocos run -s /Volumes/PART2/MyGames/BinaryLand -p android -m release
 
 [Origin: How To Start A New Game](http://www.cocos2d-x.org/docs/manual/framework/native/v3/getting-started/how-to-start-a-new-game/en)
