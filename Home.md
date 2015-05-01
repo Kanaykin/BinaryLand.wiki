@@ -12,3 +12,5 @@ Welcome to the BinaryLand wiki!
 * cocos run -s /Volumes/PART2/MyGames/BinaryLand -p android -m release
 
 [Origin: How To Start A New Game](http://www.cocos2d-x.org/docs/manual/framework/native/v3/getting-started/how-to-start-a-new-game/en)
+
+**[How to Build an Android Project with Eclipse](http://www.cocos2d-x.org/wiki/How_to_Build_an_Android_Project_with_Eclipse)**
