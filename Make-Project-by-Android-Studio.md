@@ -1,1 +1,1 @@
-Make Project by Android Studio
+**[Original video](http://www.youtube.com/watch?v=VLeGy1foMQA)**
