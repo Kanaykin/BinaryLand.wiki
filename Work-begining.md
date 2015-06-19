@@ -11,8 +11,8 @@
 * Clone the repo from GitHub.
  $ git clone https://github.com/cocos2d/cocos2d-x.git
 * After cloning the repo, please execute download-deps.py to download and install dependencies.
-  cd cocos2d-x
-  cocos2d-x $ python download-deps.py
+  1. cd cocos2d-x
+  2. cocos2d-x $ python download-deps.py
 
 
 
