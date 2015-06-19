@@ -6,3 +6,13 @@
 
 ### 2. Prepare work space
 * install [Android Studio](http://developer.android.com/sdk/installing/index.html?pkg=studio)
+
+### 3. Prepare Cocos2d
+* Clone the repo from GitHub.
+ $ git clone https://github.com/cocos2d/cocos2d-x.git
+* After cloning the repo, please execute download-deps.py to download and install dependencies.
+ $ cd cocos2d-x
+ cocos2d-x $ python download-deps.py
+
+
+
