@@ -15,7 +15,8 @@
   2. cocos2d-x $ python download-deps.py
 * After running download-deps.py.
   1. cocos2d-x $ git submodule update --init
-
+* Setup
+  1. ./setup.py
 
 
 
