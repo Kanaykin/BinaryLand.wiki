@@ -1,3 +1,6 @@
+### 0. Two different GitHub accounts
+##Step 1: Generate Two SSH Keys
+
 ### 1. Repository cloning
 * git clone https://github.com/Kanaykin/BinaryLand.git
 * cd BinaryLand
